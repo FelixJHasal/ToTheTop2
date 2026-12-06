@@ -1295,6 +1295,7 @@ GameObject:
   - component: {fileID: 351794242}
   - component: {fileID: 351794241}
   - component: {fileID: 351794240}
+  - component: {fileID: 351794244}
   m_Layer: 0
   m_Name: Timer_End
   m_TagString: Untagged
@@ -1481,6 +1482,14 @@ RectTransform:
   m_AnchoredPosition: {x: -399.8908, y: -178.83}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &351794244
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351794239}
+  m_CullTransparentMesh: 1
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -4939,6 +4948,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 90}
+--- !u!20 &1667266489 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 3730414175565977916, guid: be6e060e4103a7e44a103cb6bb4ee42c, type: 3}
+  m_PrefabInstance: {fileID: 3371996525366643831}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1702063454
 GameObject:
   m_ObjectHideFlags: 0
@@ -5232,7 +5246,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 2
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1667266489}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
